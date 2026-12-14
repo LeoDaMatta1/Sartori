@@ -5,7 +5,7 @@
   <!-- Painting home -->
   <url>
     <loc>https://sartoricorporationusa.com/</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -13,37 +13,37 @@
   <!-- Blog -->
   <url>
     <loc>https://sartoricorporationusa.com/blog/index.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/blog/best-painting-company-cape-cod.html</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/blog/how-much-does-it-cost-to-paint-a-house-cape-cod.html</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/blog/choosing-exterior-paint-cape-cod-salt-air.html</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/blog/signs-time-to-repaint-exterior.html</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/blog/kitchen-cabinet-painting-review-tricia-cape-cod.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -51,7 +51,7 @@
   <!-- Trust / credentials -->
   <url>
     <loc>https://sartoricorporationusa.com/licenses-insurance.html</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -59,25 +59,25 @@
   <!-- Service pages -->
   <url>
     <loc>https://sartoricorporationusa.com/painting/interior.html</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/painting/exterior.html</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/painting/gabinetes.html</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/painting/portas-janelas.html</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -85,45 +85,52 @@
   <!-- Local SEO city pages -->
   <url>
     <loc>https://sartoricorporationusa.com/painting/house-painters-chatham-ma.html</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/painting/house-painters-osterville-ma.html</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/painting/house-painters-falmouth-ma.html</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/painting/house-painters-hyannis-ma.html</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/painting/house-painters-yarmouth-ma.html</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/painting/house-painters-sandwich-ma.html</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/painting/house-painters-barnstable-ma.html</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://sartoricorporationusa.com/privacy-policy.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
   </url>
 
 </urlset>
