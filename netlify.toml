@@ -68,8 +68,18 @@
   status = 301
 
 [[redirects]]
+  from = "/painting/areas-we-serve"
+  to = "/painting/areas-we-serve.html"
+  status = 301
+
+[[redirects]]
   from = "/painting/cabinet-refinishing"
   to = "/painting/cabinet-refinishing.html"
+  status = 301
+
+[[redirects]]
+  from = "/painting/carpentry-wood-rot-repair"
+  to = "/painting/carpentry-wood-rot-repair.html"
   status = 301
 
 [[redirects]]
@@ -123,6 +133,11 @@
   status = 301
 
 [[redirects]]
+  from = "/painting/power-washing"
+  to = "/painting/power-washing.html"
+  status = 301
+
+[[redirects]]
   from = "/privacy-policy"
   to = "/privacy-policy.html"
   status = 301
@@ -154,12 +169,12 @@
 
 [[redirects]]
   from = "/carpentry/*"
-  to = "/painting/exterior.html"
+  to = "/painting/carpentry-wood-rot-repair.html"
   status = 301
 
 [[redirects]]
   from = "/power-washing-services-in-orleans-ma/*"
-  to = "/painting/exterior.html"
+  to = "/painting/power-washing.html"
   status = 301
 
 

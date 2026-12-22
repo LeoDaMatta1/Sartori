@@ -5,7 +5,7 @@
   <!-- Painting home -->
   <url>
     <loc>https://sartoricorporationusa.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -31,13 +31,13 @@
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/blog/choosing-exterior-paint-cape-cod-salt-air.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/blog/signs-time-to-repaint-exterior.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -65,7 +65,7 @@
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/painting/exterior.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -77,6 +77,24 @@
   </url>
   <url>
     <loc>https://sartoricorporationusa.com/painting/doors-windows.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sartoricorporationusa.com/painting/power-washing.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sartoricorporationusa.com/painting/carpentry-wood-rot-repair.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sartoricorporationusa.com/painting/areas-we-serve.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
