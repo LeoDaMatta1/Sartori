@@ -70,8 +70,8 @@ Premium painting for Cape Cod's most discerning homeowners. Family-owned and tru
 
 -   [Interior Painting](https://sartoricorporationusa.com/painting/interior.html)
 -   [Exterior Painting](https://sartoricorporationusa.com/painting/exterior.html)
--   [Cabinet Refinishing](https://sartoricorporationusa.com/painting/gabinetes.html)
--   [Doors & Windows](https://sartoricorporationusa.com/painting/portas-janelas.html)
+-   [Cabinet Refinishing](https://sartoricorporationusa.com/painting/cabinet-refinishing.html)
+-   [Doors & Windows](https://sartoricorporationusa.com/painting/doors-windows.html)
 
 #### Company
 

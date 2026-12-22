@@ -1,3 +1,9 @@
+# The .html addresses are the official ones (canonical tags, sitemap, internal
+# links). Netlify's Pretty URLs post-processing rewrites every internal link to
+# the version without .html on deploy, so it is turned off here.
+[build.processing.html]
+  pretty_urls = false
+
 # Host normalization (SEO master prompt §6.1.8).
 # Every canonical tag, JSON-LD "url", and the sitemap on this site already use
 # the apex domain with no www. This redirect makes that the enforced default
@@ -8,12 +14,126 @@
   status = 301
   force = true
 
-# Clean URL for the credentials page (optional — the page also works at
-# /licenses-insurance.html directly, which is what every on-site link uses).
+# Pages renamed from Portuguese to English (2026-12-22).
+[[redirects]]
+  from = "/painting/gabinetes.html"
+  to = "/painting/cabinet-refinishing.html"
+  status = 301
+
+[[redirects]]
+  from = "/painting/gabinetes"
+  to = "/painting/cabinet-refinishing.html"
+  status = 301
+
+[[redirects]]
+  from = "/painting/portas-janelas.html"
+  to = "/painting/doors-windows.html"
+  status = 301
+
+[[redirects]]
+  from = "/painting/portas-janelas"
+  to = "/painting/doors-windows.html"
+  status = 301
+
+# Addresses without .html go to the official .html page. No "force" on purpose:
+# an existing file always wins over an unforced rule, so these can never loop.
 [[redirects]]
   from = "/licenses-insurance"
   to = "/licenses-insurance.html"
-  status = 200
+  status = 301
+
+[[redirects]]
+  from = "/blog/best-painting-company-cape-cod"
+  to = "/blog/best-painting-company-cape-cod.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/choosing-exterior-paint-cape-cod-salt-air"
+  to = "/blog/choosing-exterior-paint-cape-cod-salt-air.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/how-much-does-it-cost-to-paint-a-house-cape-cod"
+  to = "/blog/how-much-does-it-cost-to-paint-a-house-cape-cod.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/kitchen-cabinet-painting-review-tricia-cape-cod"
+  to = "/blog/kitchen-cabinet-painting-review-tricia-cape-cod.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/signs-time-to-repaint-exterior"
+  to = "/blog/signs-time-to-repaint-exterior.html"
+  status = 301
+
+[[redirects]]
+  from = "/painting/cabinet-refinishing"
+  to = "/painting/cabinet-refinishing.html"
+  status = 301
+
+[[redirects]]
+  from = "/painting/doors-windows"
+  to = "/painting/doors-windows.html"
+  status = 301
+
+[[redirects]]
+  from = "/painting/exterior"
+  to = "/painting/exterior.html"
+  status = 301
+
+[[redirects]]
+  from = "/painting/house-painters-barnstable-ma"
+  to = "/painting/house-painters-barnstable-ma.html"
+  status = 301
+
+[[redirects]]
+  from = "/painting/house-painters-chatham-ma"
+  to = "/painting/house-painters-chatham-ma.html"
+  status = 301
+
+[[redirects]]
+  from = "/painting/house-painters-falmouth-ma"
+  to = "/painting/house-painters-falmouth-ma.html"
+  status = 301
+
+[[redirects]]
+  from = "/painting/house-painters-hyannis-ma"
+  to = "/painting/house-painters-hyannis-ma.html"
+  status = 301
+
+[[redirects]]
+  from = "/painting/house-painters-osterville-ma"
+  to = "/painting/house-painters-osterville-ma.html"
+  status = 301
+
+[[redirects]]
+  from = "/painting/house-painters-sandwich-ma"
+  to = "/painting/house-painters-sandwich-ma.html"
+  status = 301
+
+[[redirects]]
+  from = "/painting/house-painters-yarmouth-ma"
+  to = "/painting/house-painters-yarmouth-ma.html"
+  status = 301
+
+[[redirects]]
+  from = "/painting/interior"
+  to = "/painting/interior.html"
+  status = 301
+
+[[redirects]]
+  from = "/privacy-policy"
+  to = "/privacy-policy.html"
+  status = 301
+
+# /painting/ is only a stub that sends visitors to the home page. "force" is
+# needed because painting/index.html exists; it matches this exact path only.
+[[redirects]]
+  from = "/painting/"
+  to = "/"
+  status = 301
+  force = true
 
 # Clean URL for the blog (optional — every on-site link uses /blog/index.html
 # directly, so this isn't load-bearing).

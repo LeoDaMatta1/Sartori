@@ -44,13 +44,13 @@ Siding · Decks · Shingles
 
 Kitchen · Bath · Millwork
 
-](https://sartoricorporationusa.com/painting/gabinetes.html)[
+](https://sartoricorporationusa.com/painting/cabinet-refinishing.html)[
 
 ### Doors & Windows
 
 Doors · Sashes · Casings
 
-](https://sartoricorporationusa.com/painting/portas-janelas.html)
+](https://sartoricorporationusa.com/painting/doors-windows.html)
 
 Explore Our Work
 
@@ -468,7 +468,7 @@ Coastal weather is hard on paint. Salt air, wind-driven rain, and intense summer
 
 ### Do you paint or refinish kitchen cabinets?
 
-Yes, cabinet painting and cabinet refinishing are among our most-requested services. We remove doors and hardware, degrease, sand, prime, and spray-finish for a factory-smooth, durable surface that holds up to daily kitchen use. Refinishing your existing cabinets costs a fraction of a full kitchen replacement. See our [cabinet refinishing](https://sartoricorporationusa.com/painting/gabinetes.html) page for details.
+Yes, cabinet painting and cabinet refinishing are among our most-requested services. We remove doors and hardware, degrease, sand, prime, and spray-finish for a factory-smooth, durable surface that holds up to daily kitchen use. Refinishing your existing cabinets costs a fraction of a full kitchen replacement. See our [cabinet refinishing](https://sartoricorporationusa.com/painting/cabinet-refinishing.html) page for details.
 
 ### What paint brands do you use?
 
@@ -484,7 +484,7 @@ It depends on the size of the project, the condition of the surfaces, and how mu
 
 ### Do you do interior and exterior painting, or only one?
 
-Both. Sartori handles [interior painting](https://sartoricorporationusa.com/painting/interior.html) (walls, ceilings, trim, doors, staircases), [exterior painting](https://sartoricorporationusa.com/painting/exterior.html) (siding, cedar shingles, decks, porches, shutters), [cabinet refinishing](https://sartoricorporationusa.com/painting/gabinetes.html), and [doors and windows](https://sartoricorporationusa.com/painting/portas-janelas.html). Many clients bring us in for a whole-home project so one crew carries the same standard from the front door to the back deck.
+Both. Sartori handles [interior painting](https://sartoricorporationusa.com/painting/interior.html) (walls, ceilings, trim, doors, staircases), [exterior painting](https://sartoricorporationusa.com/painting/exterior.html) (siding, cedar shingles, decks, porches, shutters), [cabinet refinishing](https://sartoricorporationusa.com/painting/cabinet-refinishing.html), and [doors and windows](https://sartoricorporationusa.com/painting/doors-windows.html). Many clients bring us in for a whole-home project so one crew carries the same standard from the front door to the back deck.
 
 ### Do you handle surface prep, carpentry, and power washing?
 
@@ -628,8 +628,8 @@ Premium painting for Cape Cod's most discerning homeowners. Family-owned and tru
 
 -   [Interior Painting](https://sartoricorporationusa.com/painting/interior.html)
 -   [Exterior Painting](https://sartoricorporationusa.com/painting/exterior.html)
--   [Cabinet Refinishing](https://sartoricorporationusa.com/painting/gabinetes.html)
--   [Doors & Windows](https://sartoricorporationusa.com/painting/portas-janelas.html)
+-   [Cabinet Refinishing](https://sartoricorporationusa.com/painting/cabinet-refinishing.html)
+-   [Doors & Windows](https://sartoricorporationusa.com/painting/doors-windows.html)
 
 #### Company
 
